@@ -14,6 +14,8 @@ I build clean, tested APIs and the frontends that use them. My core stack is **J
 | [job-tracker-api](https://github.com/shahza-najeeb/job-tracker-api) | Python / Django REST job-application tracker — JWT, owner-scoped data, filtering/stats, Celery reminders, PostgreSQL/Redis. pytest tests. |
 | [job-tracker-web](https://github.com/shahza-najeeb/job-tracker-web) | Vue 3 + TypeScript kanban frontend for the tracker API — Pinia, drag-and-drop pipeline, demo mode. Vitest tests. |
 | [ai-resume-matcher](https://github.com/shahza-najeeb/ai-resume-matcher) | FastAPI AI project — resume vs job-description skill extraction and transparent TF-IDF match scoring, with matched/missing keyword gaps. pytest tests. |
+| [ai-job-assistant-web](https://github.com/shahza-najeeb/ai-job-assistant-web) | Next.js / TypeScript AI job-assistant UI — resume matcher and RAG chat interface, shadcn-style components, demo mode. Vitest tests. **Live demo: [ai-job-assistant-web-gamma.vercel.app](https://ai-job-assistant-web-gamma.vercel.app)** |
+| [rag-document-qa](https://github.com/shahza-najeeb/rag-document-qa) | FastAPI LLM/RAG document Q&A — LangGraph agent, Qdrant vector store, hybrid BM25/vector search, citations, SSE streaming. pytest tests. |
 
 Every repo includes a README with architecture and setup steps, `.env.example`, Docker, GitHub Actions CI, and automated tests.
 

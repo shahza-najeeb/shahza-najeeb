@@ -16,6 +16,7 @@ I build clean, tested APIs and the frontends that use them. My core stack is **J
 | [ai-resume-matcher](https://github.com/shahza-najeeb/ai-resume-matcher) | FastAPI AI project — resume vs job-description skill extraction and transparent TF-IDF match scoring, with matched/missing keyword gaps. pytest tests. |
 | [ai-job-assistant-web](https://github.com/shahza-najeeb/ai-job-assistant-web) | Next.js / TypeScript AI job-assistant UI — resume matcher and RAG chat interface, shadcn-style components, demo mode. Vitest tests. **Live demo: [ai-job-assistant-web-gamma.vercel.app](https://ai-job-assistant-web-gamma.vercel.app)** |
 | [rag-document-qa](https://github.com/shahza-najeeb/rag-document-qa) | FastAPI LLM/RAG document Q&A — LangGraph agent, Qdrant vector store, hybrid BM25/vector search, citations, SSE streaming. pytest tests. |
+| [Customer-Support-Ticket-System](https://github.com/shahza-najeeb/Customer-Support-Ticket-System) | Java 21 / Spring Boot + React/TypeScript support ticket system — JWT/RBAC, SLA tracking, audit trail, AI categorization/summary/reply suggestions, demo mode. JUnit + Vitest tests. **Live demo: [customer-support-ticket-system-sigma.vercel.app](https://customer-support-ticket-system-sigma.vercel.app)** |
 
 Every repo includes a README with architecture and setup steps, `.env.example`, Docker, GitHub Actions CI, and automated tests.
 
